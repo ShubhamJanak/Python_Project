@@ -37,3 +37,6 @@ A Python tool that uses conditional statements to decide whether a commute is po
 
 Kitchen Inventory Tracker : 
 A Python tool that uses reusable functions and local and global scope to track and manage kitchen inventory.
+
+Apply Discount Function:
+A Python tool that uses a function to calculate an item's final price after applying a percentage discount.
